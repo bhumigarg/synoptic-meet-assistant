@@ -1,23 +1,21 @@
 
-backend/models/
-*.zip
-*.tar.gz
-
-
+# Python
 venv/
 .venv/
-
-
 __pycache__/
 *.pyc
 
-
+# Audio files
 *.wav
 *.mp3
 *.webm
 *.m4a
 
+# Archives
+*.zip
+*.tar.gz
 
+# OS / Editor
 .vscode/
 .DS_Store
 Thumbs.db
